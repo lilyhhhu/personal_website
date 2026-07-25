@@ -13,7 +13,7 @@ I am experienced in 3D animation, VR game production, and multiple programming l
 
 Outside of research, I enjoy running🏃‍♀️, hiking🍃, and writing✍️. I also enjoy the process of learning and exploring novel facets of emerging technologies and media. Feel free to check out this [link](https://sites.google.com/view/lily-blog/miscellaneous) for my works 📷📝🎨.
 
----
+<!-- --- -->
 
 <!-- ### Education
 * Ph.D. Candidate, School of Future Media, University of Hong Kong, August 2026
