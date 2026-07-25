@@ -21,9 +21,9 @@ Outside of research, I enjoy running🏃‍♀️, hiking🍃, and writing✍️
 * B.Sc., School of Creative Media, City University of Hong Kong, 2019 -->
 
 
-### Skills
+<!-- ### Skills
 * Programming Language: Python, C#, JavaScript, p5.js, Processing, HTML, CSS, LaTeX
 * Statistical Analysis: R, SPSS
 * Database: SQL, MongoDB
 * Graphics and Rendering: Unity, Maya
-* Languages: English, Mandarin, Cantonese, Japanese
+* Languages: English, Mandarin, Cantonese, Japanese -->

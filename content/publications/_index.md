@@ -20,6 +20,9 @@ description: "publication"
 <br></br>
 
 + Guerra, G., **Hu, H. L.** (2026). Visual Representation of Swiss Green Party Candidates in Mobile Videos: A Human- and Machine- Assisted Multimodal Analysis. *Under Review.*
+<br></br>
+
++ Wu, Y., **Hu, H. L.** (2026). Investigating News Readers' Detection of Hallucination in LLM-Generated News: An Experimental Study. *Under Review.*
 
 ---
 
